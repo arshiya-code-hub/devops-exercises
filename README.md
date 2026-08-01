@@ -1,1 +1,1 @@
-# DevOps Exercises & Lab Modules
+# DevOps Journey: DevOps Exercises & Lab Modules
